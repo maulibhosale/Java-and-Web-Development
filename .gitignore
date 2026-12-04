@@ -1,6 +1,16 @@
-bin/
+# Java compiled files
 *.class
-.settings/
-.classpath
-.project
+
+# Generated output
+**/bin/
+**/build/
+
+# Mac system files
 .DS_Store
+
+# Eclipse workspace files
+/.metadata/
+/Servers/
+
+# Temporary files
+*.log
