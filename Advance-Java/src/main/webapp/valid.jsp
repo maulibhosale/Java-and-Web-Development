@@ -9,9 +9,9 @@
 <body>
 <% String name = request.getParameter("username"); %>
 <% String pass = request.getParameter("userpass"); %>
-<%--    <p>My Name is <%= name --%></p>
-        <p>My Password is <%= pass %></p>    --%>
-<% if(name.equals("admin") && pass.equals("123")) {
+    <p>My Name is <%= name %></p>
+    <p>My Password is <%= pass %></p>
+    <% if(name.equals("admin") && pass.equals("123")) {
 	response.sendRedirect("welcome.jsp");
 } else {
 	response.sendRedirect("error.jsp");
